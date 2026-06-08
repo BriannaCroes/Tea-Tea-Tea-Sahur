@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Home - Tea Tea Tea Sahur</title>
+    <link rel="stylesheet" href="styles/stylesheet.css">
+</head>
+<body>
+    <header>
+        <h1>Tea Tea Tea Sahur</h1>
+        <p>De beste thee voor elk moment van de dag</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="page1.html">Soorten Thee</a></li>
+            <li><a href="page2.html">Over Ons</a></li>
+        </ul>
+    </nav>
+
+    <article>
+        <h2>Welkom bij Tea Tea Tea Sahur</h2>
+        <p>Ontdek de wondere wereld van thee. Wij zijn Brianna, Haoxian en Kymani, en we zijn gepassioneerd over het vinden en delen van de meest smaakvolle en unieke theesoorten.</p>
+        <p>Kijk gerust rond op onze website om meer te leren over de verschillende soorten thee die wij aanbieden.</p>
+    </article>
+
+    <footer>
+        <p>&copy; 2026 Gemaakt door Brianna Croes, Haoxian Peng en Kymani Hazel</p>
+    </footer>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8">
+    <title>Over Ons - Tea Tea Tea Sahur</title>
+    <link rel="stylesheet" href="styles/stylesheet.css">
+</head>
+<body>
+    <header>
+        <h1>Tea Tea Tea Sahur</h1>
+        <p>Leer het team kennen</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="page1.html">Soorten Thee</a></li>
+            <li><a href="page2.html">Over Ons</a></li>
+        </ul>
+    </nav>
+
+    <article>
+        <h2>Wie zijn wij?</h2>
+        <p>Wij zijn drie studenten die samenwerken aan ons practicum Webdesign en HTML5. Dit is ons gezamenlijke project waarin wij theeliefhebbers bij elkaar willen brengen.</p>
+        
+        <h3>Het Team</h3>
+        <ul>
+            <li>Brianna Croes</li>
+            <li>Haoxian Peng</li>
+            <li>Kymani Hazel</li>
+        </ul>
+    </article>
+
+    <footer>
+        <p>&copy; 2026 Gemaakt door Brianna Croes, Haoxian Peng en Kymani Hazel</p>
+    </footer>
+</body>
+</html>
